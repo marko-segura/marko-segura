@@ -1,4 +1,4 @@
-**Marko Segura Arias**, Senior Data Engineer in Alajuela, Costa Rica.
+**Marko Segura**, Senior Data Engineer in Alajuela, Costa Rica.
 
 I turn messy files from many sources into data people can trust. Six years with US health plans; I also make games and music.
 
